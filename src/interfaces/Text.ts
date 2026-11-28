@@ -64,6 +64,24 @@ export interface UiText {
 
 export type ProjectTextContent = string | LinkDescription;
 
+export type ProjectTechnology =
+  | 'react'
+  | 'ionic'
+  | 'typescript'
+  | 'nextjs'
+  | 'html'
+  | 'css'
+  | 'javascript'
+  | 'php'
+  | 'codeigniter'
+  | 'java'
+  | 'springBoot'
+  | 'angular'
+  | 'python'
+  | 'tkinter'
+  | 'figma'
+  | 'xml';
+
 export type ProjectMedia =
   | {
     type: 'image';
@@ -82,6 +100,9 @@ export type ProjectMedia =
 export interface Project {
   title: string;
   description: ProjectTextContent;
+  date?: string;
+  updatedDate?: string;
+  technologies?: ProjectTechnology[];
   detailsTitle?: string;
   detailsDescription?: string;
   details?: ProjectTextContent[];
@@ -90,7 +111,11 @@ export interface Project {
 
 export interface ProjectsText {
   title: string;
+  descriptionLabel: string;
   detailsLabel: string;
+  technologiesLabel: string;
+  createdLabel: string;
+  updatedLabel: string;
   projects: Project[];
 }
 

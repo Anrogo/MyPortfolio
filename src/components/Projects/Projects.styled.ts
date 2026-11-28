@@ -1,5 +1,5 @@
 import { styled } from 'styled-components';
-import { Description, Li, MainSection } from '@/styles/GlobalStyle';
+import { Description, MainSection } from '@/styles/GlobalStyle';
 import { theme } from '@/styles/theme';
 
 export const ProjectsSection = styled(MainSection)`
@@ -7,9 +7,7 @@ export const ProjectsSection = styled(MainSection)`
   gap: 16px;
 `;
 
-export const ProjectsDetails = styled.div`
-
-`;
+export const ProjectsDetails = styled.div``;
 
 export const ProjectsList = styled.div`
   width: 100%;
@@ -17,24 +15,98 @@ export const ProjectsList = styled.div`
   margin-inline: auto;
   display: grid;
   grid-template-columns: repeat(
-    auto-fit,
+    auto-fill,
     minmax(min(100%, max(200px, calc((100% - 48px) / 4))), 1fr)
   );
   gap: 16px;
   align-items: start;
 `;
 
-export const ProjectsFeaturesList = styled.ul`
+export const ProjectsFeaturesList = styled.ul<{ $indented?: boolean }>`
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
   list-style-type: none;
+  margin: 12px 0 0;
+  padding: 0 0 0 ${({ $indented }) => ($indented ? '16px' : '0')};
 `;
 
-export const ProjectsLi = styled(Li)`
-  padding: 8px 0px;
+export const ProjectCardButton = styled.button`
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  width: 100%;
   height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: center;
+`;
+
+export const ProjectModalMetadata = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0;
+`;
+
+export const ProjectDetailRow = styled.div`
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: ${theme.lineHeight.xxl};
+`;
+
+export const ProjectMetadataRow = styled(ProjectDetailRow)`
+  align-items: flex-start;
+  min-height: 32px;
+`;
+
+export const ProjectDetailIcon = styled.span`
+  display: inline-flex;
+  flex: 0 0 20px;
+  align-items: center;
+  justify-content: center;
+  height: 20px;
+  color: ${({ theme }) => theme.colors.blue2};
+  font-size: ${theme.fontSize.md};
+`;
+
+export const ProjectMetadataLabel = styled.strong`
+  color: ${({ theme }) => theme.colors.blue4};
+`;
+
+export const ProjectTechnologyList = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+`;
+
+export const ProjectTechnologyBadge = styled.span`
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border: 1px solid ${({ theme }) => theme.project.detailBorder};
+  border-radius: 999px;
+  color: ${({ theme }) => theme.colors.blue4};
+  font-size: ${theme.fontSize.xs};
+  line-height: 1.2;
+`;
+
+export const ProjectTechnologyIcon = styled.span`
+  flex: 0 0 auto;
+  width: 14px;
+  height: 14px;
+  color: ${({ theme }) => theme.colors.blue2};
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
 `;
 
 export const ProjectsTitle = styled(Description)`
@@ -104,7 +176,6 @@ export const ProjectContainer = styled.div`
   min-width: 0;
   border-radius: 32px;
   padding: 16px;
-  cursor: pointer;
   background-color: ${({ theme }) => theme.project.cardBackground};
+  box-shadow: ${({ theme }) => theme.shadows.panel};
 `;
-

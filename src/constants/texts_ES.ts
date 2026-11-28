@@ -137,16 +137,20 @@ export const ExperienceTexts: ExperienceText = {
 
 export const ProjectsTexts: ProjectsText = {
   title: 'Proyectos destacados',
-  detailsLabel: 'Detalles',
+  descriptionLabel: 'Descripción',
+  detailsLabel: 'Más detalles',
+  technologiesLabel: 'Tecnologías',
+  createdLabel: 'Fecha de creación',
+  updatedLabel: 'Última modificación',
   projects: [
     {
       title: 'Pepper Clientes',
       description:
         'Aplicación móvil y web para los clientes de Pepper. Permite a los clientes gestionar sus productos, datos y documentación, así como acceder a mejores prestaciones.',
-      detailsTitle: 'Detalles',
+      date: 'Junio 2025',
+      technologies: ['react', 'ionic', 'typescript'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Creado con React, Ionic y Typescript.',
-        'Fecha de creación: junio 2025.',
         'Adaptado a móviles mediante Ionic. Disponible tanto para Android como para iOS.',
         {
           before: 'Publicado actualmente en: ',
@@ -168,10 +172,10 @@ export const ProjectsTexts: ProjectsText = {
       title: 'Landing de Venta Cruzada (Pepper)',
       description:
         'Landing web de una única página para los clientes de Pepper. Permite acceder y contratar nuevos productos como préstamos personales o refinanciar otros préstamos existentes.',
-      detailsTitle: 'Detalles',
+      date: 'Septiembre 2023',
+      technologies: ['react', 'nextjs', 'typescript'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Creado con React, NextJS y Typescript.',
-        'Fecha de creación: Septiembre 2023.',
         'Adaptado a móviles mediante un diseño responsive muy cuidado y optimizado.',
         'Fue refactorizada y mejorada en 2026 para añadir opciones de refinanciación en el caso de que se rechace la contratación de un nuevo producto.',
         'Para acceder es necesario un link que se envía en un sms. Este contiene un token verificado y válido solo para el cliente preseleccionado.',
@@ -189,10 +193,10 @@ export const ProjectsTexts: ProjectsText = {
       title: 'Pepper Comercios',
       description:
         'Aplicación móvil y web para comercios de Pepper. Permite a los comercios gestionar sus productos, préstamos y clientes, así como acceder a estadísticas y reportes',
-      detailsTitle: 'Detalles',
+      date: 'Julio 2023',
+      technologies: ['react', 'ionic', 'typescript'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Creado con React, Ionic y Typescript.',
-        'Fecha de creación: julio 2023.',
         'Adaptado a móviles mediante Ionic. Disponible tanto para Android como para iOS.',
         {
           before: 'Publicado actualmente en: ',
@@ -214,10 +218,10 @@ export const ProjectsTexts: ProjectsText = {
       title: 'Landing de pagos (Pepper)',
       description:
         'Landing web de una única página totalmente responsive para los clientes de Pepper. Permite acceder y abonar pagos de deuda pendiente, adelantar pagos o consultar sus pagos futuros.',
-      detailsTitle: 'Detalles',
+      date: 'Febrero 2023',
+      technologies: ['react', 'typescript'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Creado con React y Typescript.',
-        'Fecha de creación: febrero 2023.',
         'Adaptado a móviles mediante un diseño responsive muy cuidado y optimizado.',
         'Realicé su refactorización en profundidad en 2025 además de incorporar nuevas funcionalidades y mejoras de rendimiento.',
         'Para acceder es necesario un link que se envía en un sms, o bien desde la app de Clientes. Este enlace contiene un token verificado y válido solo para un cliente concreto.',
@@ -235,12 +239,12 @@ export const ProjectsTexts: ProjectsText = {
       title: 'Mi antiguo portfolio web',
       description:
         'Creado en noviembre 2021 y actualizado durante los años posteriores. Refleja mis comienzos como desarrollador web y la búsqueda de mostrarme al mundo laboral con un diseño moderno y fluido.',
-      detailsTitle: 'Detalles',
+      date: 'Noviembre 2021',
+      technologies: ['html', 'css', 'javascript', 'php'],
+      detailsTitle: 'Más detalles',
       detailsDescription:
         'Mi portfolio actual se basa en la renovación de este con un enfoque moderno y minimalista. Detalles a destacar del antiguo portfolio:',
       details: [
-        'Creado exclusivamente con HTML, CSS y JS. Y con PHP para el envío de correos de contacto.',
-        'Fecha de creación: 18 de noviembre de 2021.',
         {
           before: 'Publicado hasta 2026 en https://antonioweb.es, y ahora alojado en ',
           linkText: 'Vercel',
@@ -267,11 +271,10 @@ export const ProjectsTexts: ProjectsText = {
       title: 'NetJob',
       description:
         'Se trata de mi Proyecto final, en grupo, del Grado Superior de Desarrollo de Aplicaciones Multiplataforma en el CEV - Escuela Superior de Formación Audiovisual, Animación 3D y Nuevas Tecnologías.',
-      detailsTitle: 'Detalles',
+      date: 'Febrero - mayo 2022',
+      technologies: ['java', 'typescript', 'springBoot', 'angular'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Lenguaje/s: Java + TypeScript',
-        'Frameworks: Spring Boot (backend) + Angular (frontend)',
-        'Fecha de creación: febrero - mayo 2022.',
         'Autores: Antonio Rodríguez González + José Carlos, Juanpe, Kevin, Jorge, Álex, Oleksandra, Santi y Leire.',
         {
           before: 'GitHub: ',
@@ -299,11 +302,11 @@ export const ProjectsTexts: ProjectsText = {
       title: 'Blog Argaming',
       description:
         'Se trata de mi proyecto final para el Grado Superior de Desarrollo de Aplicaciones Web en el Instituto Virgen del Carmen (Jaén), del curso 2019/20.',
-      detailsTitle: 'Detalles',
+      date: 'Junio 2020',
+      updatedDate: 'Noviembre 2021',
+      technologies: ['html', 'css', 'javascript', 'php', 'codeigniter'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Lenguaje/s: HTML, CSS, JS y PHP. Framework de PHP: CodeIgniter 3.1',
-        'Fecha de creación: Junio 2020.',
-        'Fecha última modificación: Noviembre 2021.',
         {
           before: 'GitHub: ',
           linkText: 'blog Argaming',
@@ -330,11 +333,11 @@ export const ProjectsTexts: ProjectsText = {
           'https://www.udemy.com/course/universidad-python-desde-cero-hasta-experto-django-flask-rest-web/',
         after: ' (47 h).',
       },
-      detailsTitle: 'Detalles',
+      date: 'Enero 2022',
+      technologies: ['python', 'tkinter'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Lenguaje/s: Python.',
         'IDE: PyCharm.',
-        'Fecha de creación: 15 de enero de 2022.',
         {
           before: 'GitHub: ',
           linkText: 'calculadora',
@@ -354,10 +357,10 @@ export const ProjectsTexts: ProjectsText = {
       title: 'HealthyCook App',
       description:
         'Diseño UI - UX para aplicación móvil de cocina saludable. Forma parte del ejercicio de la asignatura Desarrollo de Interfaces (UI) y Experiencia de Usuario (UX) de 2º DAM.',
-      detailsTitle: 'Detalles',
+      date: 'Diciembre 2021',
+      technologies: ['figma'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Software: desarrollado mediante la aplicación Figma.',
-        'Fecha de creación: 5 de diciembre de 2021.',
         {
           before: 'Figma: ',
           linkText: 'HealthyCook App',
@@ -376,12 +379,13 @@ export const ProjectsTexts: ProjectsText = {
     },
     {
       title: 'Tu app para eventos',
-      description: 'Aplicación basada en un diseño de agenda para eventos. Incluyo geolocalización del evento, su fecha y hora, y un título que lo define. Se trataba de un ejercicio de clase en el que pusimos en práctica diseño con varias pantallas, compartir datos entre éstas, e integración y uso de mapas.',
-      detailsTitle: 'Detalles',
+      description:
+        'Aplicación basada en un diseño de agenda para eventos. Incluyo geolocalización del evento, su fecha y hora, y un título que lo define. Se trataba de un ejercicio de clase en el que pusimos en práctica diseño con varias pantallas, compartir datos entre éstas, e integración y uso de mapas.',
+      date: 'Diciembre 2020',
+      technologies: ['java', 'xml'],
+      detailsTitle: 'Más detalles',
       details: [
-        'Lenguaje/s: Java, XML.',
         'IDE: AndroidStudio.',
-        'Fecha de creación: 4 de diciembre de 2020.',
         {
           before: 'Presentación de la app: ',
           linkText: 'YourEvents',

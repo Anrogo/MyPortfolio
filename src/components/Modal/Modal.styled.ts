@@ -1,6 +1,6 @@
-import styled from "styled-components";
-import { theme } from "@/styles/theme";
-import { SectionSubtitle } from "@/styles/GlobalStyle";
+import styled from 'styled-components';
+import { theme } from '@/styles/theme';
+import { SectionSubtitle } from '@/styles/GlobalStyle';
 
 export const ModalOverlay = styled.div`
   position: fixed;
@@ -15,7 +15,7 @@ export const ModalOverlay = styled.div`
 
 export const ModalContent = styled.div`
   display: flex;
-  flex-direction: column;    
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   max-width: 60vh;
@@ -36,7 +36,7 @@ export const ModalHeader = styled.div`
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  padding: 8px 8px 0;
+  padding: 8px;
   margin-bottom: -16px;
 `;
 
@@ -50,20 +50,19 @@ export const ModalSectionTitle = styled(SectionSubtitle)`
 export const ModalCloseButton = styled.button`
   display: grid;
   place-items: center;
-  flex: 0 0 24px;
-  width: 24px;
-  height: 24px;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
   padding: 0;
   border: 0;
   border-radius: 50%;
   background: transparent;
   color: ${({ theme }) => theme.colors.blue4};
   font: inherit;
-  font-size: 24px;
+  font-size: 22px;
   line-height: 1;
   cursor: pointer;
-  transition:
-    background-color 160ms ease;
+  transition: background-color 160ms ease;
 
   &:hover {
     background-color: ${({ theme }) => theme.project.detailBorder};
@@ -71,7 +70,7 @@ export const ModalCloseButton = styled.button`
   }
 
   &:focus-visible {
-    outline: 2px solid ${theme.colors.blue4};
+    outline: 2px solid ${({ theme }) => theme.colors.blue4};
     outline-offset: 2px;
   }
 `;
