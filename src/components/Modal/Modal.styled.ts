@@ -50,9 +50,9 @@ export const ModalSectionTitle = styled(SectionSubtitle)`
 export const ModalCloseButton = styled.button`
   display: grid;
   place-items: center;
-  flex: 0 0 36px;
-  width: 36px;
-  height: 36px;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -67,6 +67,7 @@ export const ModalCloseButton = styled.button`
 
   &:hover {
     background-color: ${({ theme }) => theme.project.detailBorder};
+    color: ${({ theme }) => theme.colors.blue0};
   }
 
   &:focus-visible {

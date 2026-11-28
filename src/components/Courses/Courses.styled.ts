@@ -1,10 +1,10 @@
 import { styled } from 'styled-components';
-import { MainSection } from '@/styles/GlobalStyle';
 
-export const CoursesSection = styled(MainSection)`
+export const CoursesSection = styled.div`
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
   width: 100%;
-  align-items: start;
-  margin-left: 60px;
 `;
 
 export const CoursesList = styled.ul`

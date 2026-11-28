@@ -461,19 +461,19 @@ export const CoursesTexts: CourseText = {
     },
     {
       date: '2018',
-      description: 'CCNA Switching & Routing: Basic principles of routing and switching.'
+      description: 'CCNA Switching & Routing: Basic principles of routing and switching'
     },
     {
       date: '2018',
-      description: 'Cisco Networking Academy Cybersecurity Essentials.'
+      description: 'Cisco Networking Academy Cybersecurity Essentials'
     },
     {
       date: '2018',
-      description: 'Cisco Networking Academy Introduction to Cybersecurity.'
+      description: 'Cisco Networking Academy Introduction to Cybersecurity'
     },
     {
       date: '2017',
-      description: 'CCNA Switching & Routing: Introduction to networking.'
+      description: 'CCNA Switching & Routing: Introduction to networking'
     },
   ]
 };

@@ -1,9 +1,10 @@
 import CalculatorImg from '@/assets/images/calculadora_python.webp';
+import HealthyCookAppImg from '@/assets/images/healthy-cook-app.webp';
 import NetJobHome from '@/assets/images/netjob-home.webp';
-import PepperClientesImg from '@/assets/images/pepper-clientes-web.webp';
-import PepperComerciosImg from '@/assets/images/pepper-comercios-web.webp';
 import PepperImg1 from '@/assets/images/pepper-1.jpg';
 import PepperImg2 from '@/assets/images/pepper-2.jpg';
+import PepperClientesImg from '@/assets/images/pepper-clientes-web.webp';
+import PepperComerciosImg from '@/assets/images/pepper-comercios-web.webp';
 import ArgamingImg from '@/assets/images/portada_argaming.webp';
 import OldPortfolioImg from '@/assets/images/portfolio-web-viejo.webp';
 import YourEventsAppImg from '@/assets/images/your-events-app.webp';
@@ -366,9 +367,11 @@ export const ProjectsTexts: ProjectsText = {
         },
       ],
       media: {
-        type: 'iframe',
-        src: 'https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FEUhjwcPGLIoAh10vOgVlHZ%2FMockups-Healthycook-App%3Fnode-id%3D34%253A124%26scaling%3Dscale-down%26page-id%3D0%253A1%26starting-point-node-id%3D34%253A124',
-        title: 'Vista previa del prototipo HealthyCook App en Figma',
+        type: 'image',
+        src: HealthyCookAppImg,
+        width: 240,
+        height: 426,
+        alt: 'Vista previa del prototipo HealthyCook App en Figma',
       },
     },
     {
@@ -401,23 +404,24 @@ export const EducationTexts: EducationText = {
   title: 'Educación y estudios',
   education: [
     {
-      dates: '2020-2022:',
-      description:
-        'CFGS Técnico Superior en Desarrollo de Aplicaciones Multiplataforma. En el CEV - Escuela Superior de Comunicación, Imagen y Sonido de Madrid.',
+      title: 'CFGS Técnico Superior en Desarrollo de Aplicaciones Multiplataforma',
+      dates: '2020-2022',
+      location: 'En el CEV - Escuela Superior de Comunicación, Imagen y Sonido de Madrid',
     },
     {
-      dates: '2019-2020:',
-      description:
-        'CFGS Técnico Superior en Desarrollo de Aplicaciones Web. En el instituto IES Virgen del Carmen, Jaén.',
+      title: 'CFGS Técnico Superior en Desarrollo de Aplicaciones Web',
+      dates: '2019-2020',
+      location: 'En el instituto IES Virgen del Carmen, Jaén',
     },
     {
-      dates: '2016-2018:',
-      description:
-        'CFGS Técnico Superior en Administración de Sistemas Informáticos en Red. En el instituto IES Los Cerros, Úbeda.',
+      title: 'CFGS Técnico Superior en Administración de Sistemas Informáticos en Red',
+      dates: '2016-2018',
+      location: 'En el instituto IES Los Cerros, Úbeda',
     },
     {
-      dates: '2012-2014:',
-      description: 'Bachillerato científico-tecnológico. En el instituto IES Los Cerros, Úbeda',
+      title: 'Bachillerato científico-tecnológico',
+      dates: '2012-2014',
+      location: 'En el instituto IES Los Cerros, Úbeda',
     },
   ],
 };
@@ -459,19 +463,19 @@ export const CoursesTexts: CourseText = {
     },
     {
       date: '2018',
-      description: 'CCNA Switching & Routing: Principios básicos de routing y switching.'
+      description: 'CCNA Switching & Routing: Principios básicos de routing y switching'
     },
     {
       date: '2018',
-      description: 'Cisco Networking Academy Cybersecurity Essentials.'
+      description: 'Cisco Networking Academy Cybersecurity Essentials'
     },
     {
       date: '2018',
-      description: 'Cisco Networking Academy Introduction to Cybersecurity.'
+      description: 'Cisco Networking Academy Introduction to Cybersecurity'
     },
     {
       date: '2017',
-      description: 'CCNA Switching & Routing: Introducción a redes.'
+      description: 'CCNA Switching & Routing: Introducción a redes'
     },
   ]
 };

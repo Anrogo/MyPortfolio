@@ -28,8 +28,9 @@ export interface EducationText {
 }
 
 export interface Education {
+  title: string;
   dates: string;
-  description: string;
+  location: string;
 }
 
 export interface HomeText {
