@@ -28,8 +28,9 @@ export interface EducationText {
 }
 
 export interface Education {
+  title: string;
   dates: string;
-  description: string;
+  location: string;
 }
 
 export interface HomeText {
@@ -63,6 +64,24 @@ export interface UiText {
 
 export type ProjectTextContent = string | LinkDescription;
 
+export type ProjectTechnology =
+  | 'react'
+  | 'ionic'
+  | 'typescript'
+  | 'nextjs'
+  | 'html'
+  | 'css'
+  | 'javascript'
+  | 'php'
+  | 'codeigniter'
+  | 'java'
+  | 'springBoot'
+  | 'angular'
+  | 'python'
+  | 'tkinter'
+  | 'figma'
+  | 'xml';
+
 export type ProjectMedia =
   | {
     type: 'image';
@@ -81,6 +100,9 @@ export type ProjectMedia =
 export interface Project {
   title: string;
   description: ProjectTextContent;
+  date?: string;
+  updatedDate?: string;
+  technologies?: ProjectTechnology[];
   detailsTitle?: string;
   detailsDescription?: string;
   details?: ProjectTextContent[];
@@ -89,7 +111,11 @@ export interface Project {
 
 export interface ProjectsText {
   title: string;
+  descriptionLabel: string;
   detailsLabel: string;
+  technologiesLabel: string;
+  createdLabel: string;
+  updatedLabel: string;
   projects: Project[];
 }
 
@@ -99,8 +125,19 @@ export interface PortfolioTexts {
   ExperienceTexts: ExperienceText;
   ProjectsTexts: ProjectsText;
   EducationTexts: EducationText;
+  CoursesTexts: CourseText;
   NavBarLinkTexts: NavBarLinkText;
   UiTexts: UiText;
 }
 
 export type Language = 'es' | 'en';
+
+export interface CourseText {
+  title: string;
+  courses: Course[];
+}
+
+export interface Course {
+  date: string;
+  description: string;
+}

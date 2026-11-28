@@ -15,7 +15,7 @@ export const GlobalStyle = createGlobalStyle`
     font-family: 'Inter', sans-serif;
     background-color: ${({ theme }) => theme.colors.blue1};
     background-image: ${({ theme }) =>
-    `linear-gradient(${theme.backgroundOverlay}, ${theme.backgroundOverlay}), url('/images/olivar.webp')`};
+      `linear-gradient(${theme.backgroundOverlay}, ${theme.backgroundOverlay}), url('/images/olivar.webp')`};
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -54,7 +54,7 @@ export const Subtitle = styled.span<TextsProps>`
   line-height: ${(props) => (props.lineHeight ? props.lineHeight : theme.lineHeight.jumbo)};
 
   @media (max-width: 500px) {
-    font-size: ${theme.fontSize.lg};
+    font-size: ${theme.fontSize.xl};
   }
 `;
 
@@ -114,8 +114,12 @@ export const Container = styled.div`
   display: flex;
   flex-direction: column;
   width: 100%;
-  gap: 8px;
+  gap: ${theme.spacing.xxl};
   align-items: center;
+
+  @media (max-width: 768px) {
+    gap: ${theme.spacing.xl};
+  }
 `;
 
 export const MainSection = styled.section`
@@ -129,6 +133,12 @@ export const MainSection = styled.section`
   @media (max-width: 768px) {
     margin: ${theme.spacing.md};
   }
+`;
+
+export const SectionSubtitle = styled(Subtitle)`
+  width: 100%;
+  display: flex;
+  justify-content: center;
 `;
 
 export const Li = styled.li`

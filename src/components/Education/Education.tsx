@@ -1,17 +1,25 @@
-import { EducationList, EducationListDetail, EducationSection } from './Education.styled';
+import {
+  EducationDescription,
+  EducationList,
+  EducationListDetail,
+  EducationSection,
+  EducationTitle,
+} from './Education.styled';
 import type { EducationText } from '@/interfaces/Text';
-import { Description, Subtitle, Text } from '@/styles/GlobalStyle';
+import { SectionSubtitle, Text } from '@/styles/GlobalStyle';
 import { theme } from '@/styles/theme';
 
 const Education = ({ texts }: { texts: EducationText }) => {
   return (
     <EducationSection id="education">
-      <Subtitle fontWeight={theme.fontWeight.light}>{texts.title}</Subtitle>
+      <SectionSubtitle fontWeight={theme.fontWeight.light}>{texts.title}</SectionSubtitle>
       <EducationList>
         {texts.education.map((education) => (
-          <EducationListDetail key={education.dates}>
-            <Description>{education.dates}</Description>
-            <Text> {education.description}</Text>
+          <EducationListDetail key={education.title}>
+            <EducationTitle>{education.title}</EducationTitle>
+            <Text> ({education.dates})</Text>
+            <br />
+            <EducationDescription>{education.location}.</EducationDescription>
           </EducationListDetail>
         ))}
       </EducationList>
