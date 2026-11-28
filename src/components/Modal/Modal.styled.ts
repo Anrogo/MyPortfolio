@@ -1,6 +1,6 @@
-import styled from 'styled-components';
-import { theme } from '@/styles/theme';
+import { styled } from 'styled-components';
 import { SectionSubtitle } from '@/styles/GlobalStyle';
+import { theme } from '@/styles/theme';
 
 export const ModalOverlay = styled.div`
   position: fixed;

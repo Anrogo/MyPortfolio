@@ -1,6 +1,6 @@
 import { CoursesList, CoursesListDetail, CoursesSection } from './Courses.styled';
 import type { CourseText } from '@/interfaces/Text';
-import { Description, SectionSubtitle, Text } from '@/styles/GlobalStyle';
+import { Description, SectionSubtitle } from '@/styles/GlobalStyle';
 import { theme } from '@/styles/theme';
 
 const Courses = ({ texts }: { texts: CourseText }) => {

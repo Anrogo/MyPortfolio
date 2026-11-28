@@ -1,6 +1,6 @@
+import { styled } from 'styled-components';
 import { Description } from '@/styles/GlobalStyle';
 import { theme } from '@/styles/theme';
-import { styled } from 'styled-components';
 
 export const EducationSection = styled.div`
   display: flex;

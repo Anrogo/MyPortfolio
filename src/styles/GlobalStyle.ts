@@ -114,7 +114,7 @@ export const Container = styled.div`
   display: flex;
   flex-direction: column;
   width: 100%;
-  gap: 8px;
+  gap: 16px;
   align-items: center;
 `;
 

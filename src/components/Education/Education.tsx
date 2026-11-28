@@ -6,7 +6,7 @@ import {
   EducationTitle,
 } from './Education.styled';
 import type { EducationText } from '@/interfaces/Text';
-import { Description, SectionSubtitle, Text } from '@/styles/GlobalStyle';
+import { SectionSubtitle, Text } from '@/styles/GlobalStyle';
 import { theme } from '@/styles/theme';
 
 const Education = ({ texts }: { texts: EducationText }) => {
