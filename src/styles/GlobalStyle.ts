@@ -54,7 +54,7 @@ export const Subtitle = styled.span<TextsProps>`
   line-height: ${(props) => (props.lineHeight ? props.lineHeight : theme.lineHeight.jumbo)};
 
   @media (max-width: 500px) {
-    font-size: ${theme.fontSize.lg};
+    font-size: ${theme.fontSize.xl};
   }
 `;
 

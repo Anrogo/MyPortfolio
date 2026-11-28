@@ -11,7 +11,7 @@ const Courses = ({ texts }: { texts: CourseText }) => {
         {texts.courses.map((Course) => (
           <CoursesListDetail key={Course.description}>
             <Description>{Course.date}. </Description>
-            <Text> {Course.description}.</Text>
+            <Description> {Course.description}.</Description>
           </CoursesListDetail>
         ))}
       </CoursesList>
