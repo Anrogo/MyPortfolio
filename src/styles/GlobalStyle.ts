@@ -15,7 +15,7 @@ export const GlobalStyle = createGlobalStyle`
     font-family: 'Inter', sans-serif;
     background-color: ${({ theme }) => theme.colors.blue1};
     background-image: ${({ theme }) =>
-    `linear-gradient(${theme.backgroundOverlay}, ${theme.backgroundOverlay}), url('/images/olivar.webp')`};
+      `linear-gradient(${theme.backgroundOverlay}, ${theme.backgroundOverlay}), url('/images/olivar.webp')`};
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -114,8 +114,12 @@ export const Container = styled.div`
   display: flex;
   flex-direction: column;
   width: 100%;
-  gap: 16px;
+  gap: ${theme.spacing.xxl};
   align-items: center;
+
+  @media (max-width: 768px) {
+    gap: ${theme.spacing.xl};
+  }
 `;
 
 export const MainSection = styled.section`

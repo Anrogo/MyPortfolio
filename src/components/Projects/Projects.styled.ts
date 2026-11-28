@@ -4,7 +4,7 @@ import { theme } from '@/styles/theme';
 
 export const ProjectsSection = styled(MainSection)`
   width: 100%;
-  gap: 16px;
+  gap: 32px;
 `;
 
 export const ProjectsDetails = styled.div``;
@@ -131,7 +131,7 @@ export const IframeContainer = styled.div`
     height: 100%;
     max-width: 100%;
     aspect-ratio: 375 / 812;
-    border-radius: 16px;
+    border-radius: ${theme.spacing.xl};
   }
 `;
 
@@ -148,7 +148,8 @@ export const ImgContainer = styled.div`
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
-    border-radius: 16px;
+    border-radius: ${theme.spacing.xxl};
+    clip-path: inset(0 round ${theme.spacing.xxl});
   }
 
   img.argamingImg {
